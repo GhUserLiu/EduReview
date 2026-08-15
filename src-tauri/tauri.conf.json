@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "EduReview",
+  "productName": "AutoMarketingEval",
   "version": "1.0.0",
-  "identifier": "Liuzhaoqi",
+  "identifier": "com.liuzhaoqi.auto-marketing-eval",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:3000",
@@ -12,7 +12,7 @@
   "app": {
     "windows": [
       {
-        "title": "汽车营销课程评价系统",
+        "title": "汽车营销课堂教学评价系统",
         "width": 1400,
         "height": 900,
         "resizable": true,

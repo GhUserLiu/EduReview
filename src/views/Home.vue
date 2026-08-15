@@ -1,6 +1,6 @@
 <template>
   <div class="home-page">
-    <h1 class="page-title">首页 - 《汽车营销》教学评估</h1>
+    <h1 class="page-title">首页 - 《汽车营销》课堂教学评价</h1>
 
     <!-- 顶部统计面板 -->
     <div class="statistics-panel">

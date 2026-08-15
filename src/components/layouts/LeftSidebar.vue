@@ -1,7 +1,7 @@
 <template>
   <div class="sidebar">
     <div class="sidebar-header">
-      <h1>汽车营销课程评价</h1>
+      <h1>汽车营销课堂教学评价</h1>
       <p class="subtitle">山西工程科技职业大学</p>
     </div>
     <el-menu
